@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+lightgbm>=4.0
+holidays>=0.40
+statsmodels>=0.14
+pmdarima>=2.0
+prophet>=1.1
